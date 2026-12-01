@@ -1,0 +1,72 @@
+<script>
+    const  today =  new Date() //today date
+    console.log(today)
+
+    const numeric_date = Number(today) //epoch time(date -> no)
+    console.log(numeric_date)
+    console.log(today.getTime()) //epoch time
+
+    const old_date = new Date ("2023/10/09 10:00:30") //whole date details
+    console.log(old_date)
+
+    var standard_date = new Date(1783611384257) //(no ->date)
+    console.log(standard_date)
+
+    let decision = true //boolean -> no
+    let decision_number = Number(decision) 
+    console.log(decision_number) // if it is true then 1 otherwise 0
+
+    let isAdmin = 1 //no -> boolean
+    isAdmin = Boolean( isAdmin)
+    console.log("isAdmin", isAdmin)
+
+    let name = "APARNA " //length
+    console.log(name.length)
+
+    let  say1 = "HII" //concat
+    say1 = say1.concat(" ",name)
+    console.log(say1)
+
+    let  Say2 = "HII"
+    Say2 = Say2 + " " + name //concatenation
+    console.log(Say2)
+
+
+    let replace_say1 = say1.replace("HII","HELLO")//replacing
+    console.log( replace_say1)
+    
+    company_name = "scope india,india" //using regext globally
+    let regex = company_name.replace(/india/g,"Wala")
+    console.log(regex)
+    console.log(company_name.indexOf("india")) //index of first india 6
+    console.log(company_name.lastIndexOf("india")) //index of last india 12
+    console.log(company_name.match(/india/g))//how many times it comes(case sensitive)
+    console.log(company_name.match(/india/gi))//how many times it comes(case insensitive)
+    console.log(company_name.search("scope")) //place of the word
+
+    var fruits = ["mango","papaya","gooseberry"] //single dimensional 
+    console.log(fruits[0])
+
+    var fruits = [["mango","papaya","gooseberry"], //two dimensional
+                  ["apple","orange","banana"]]
+    console.log(fruits[1][1]) 
+    
+    var fruits = [["mango","papaya","gooseberry"], //multi dimensional
+                  ["apple","orange",["yellow banana","green banana","orange banana"]]]
+    console.log(fruits[1][2][1])              
+
+
+
+
+
+
+
+    
+
+
+
+
+
+    
+ 
+</script>

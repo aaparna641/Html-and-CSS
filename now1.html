@@ -1,0 +1,33 @@
+<script>
+
+    function flattenArray(arr){
+        result =[]
+        for(i of arr){
+         if(Array.isArray(i)){
+           result = result.concat(flattenArray(i)) 
+        }else{
+         result.push(i)
+        }
+      }
+      return result
+    }
+// or
+    
+// function flattenArray(arr){
+//       let  result =[]
+//     for(let i=0;i<arr.length;i++){
+//       if(Array.isArray(arr[i])){
+//          let flat = flattenArray(arr[i])
+//          for(let j=0;j<flat.length;j++){
+//             result.push(flat[j])
+//          }
+//       }else{
+//          result.push(arr[i])
+//       }
+//     }
+
+//     return result;
+//    }
+   let final =  flattenArray([1,[2,[3,[4,5]],6],7])
+    document.write(final)
+</script>

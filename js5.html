@@ -1,0 +1,70 @@
+<script>
+     var num1 = Number(prompt("Enter the first number")) //20
+     var num2 = Number(prompt("Enter the second number")) //12
+     var operator = prompt("Enter the operator") //*
+ 
+     var sum = num1+num2
+     var difference = num1 - num2
+     var Product = num1*num2
+     var Division = num1/num2
+     document.write("sum of numbers =", sum +"<br/>")
+
+     if(operator == "+" ){
+        document.write("sum =",sum)
+     }else if (operator == "-"){
+        document.write("Difference of numbers =", difference+"<br/>" )
+     }else if (operator == "*" ){
+        document.write("Product of numbers =",Product +"<br/>" )
+     }else if (operator == "/" ){
+        document.write("Division of numbers =",Division +"<br/>" )
+     }else{
+        document.write("Error with numbers" +"<br/>")
+     }
+
+     var num3 = Number(prompt("Enter the number to find the divisiblity")) //30
+
+     if(num3 % 3 == 0){
+       document.write("FIZZ" +"<br/>")
+     }else if(num3 % 5 == 0){
+        document.write("BUZZ" +"<br/>")
+     }else if (num3 % 3 == 0 && num3 % 5 == 0){
+        document.write("FIZZBUSS" +"<br/>")
+     }else{
+        document.write("Not divsible by 5 and 3" +"<br/>")
+     }
+
+     var day = prompt("Enter any number to find the day in week") //4
+
+     if( day == 1){
+        document.write("Monday" +"<br/>")
+     }else if (day == 2){
+        document.write("Tuesday" +"<br/>")
+     }else if (day == 3){
+        document.write("Wednesday" +"<br/>")
+     }else if (day == 4){
+        document.write("Thursday" +"<br/>")
+     }else if (day == 5){
+        document.write("Friday" +"<br/>")
+     }else if (day == 6){
+        document.write("Saturday" +"<br/>")
+     }else if (day == 7){
+        document.write("Sunday"+"<br/>")
+     }else{
+        document.write("Invalid Day" +"<br/>")
+     }
+
+     var marks = Number(prompt("Enter your marks between(0-100)")) //70
+
+     if(marks >=90 && marks <=100){
+        document.write(" Grade A")
+     }else if (marks >= 70 && marks <= 89){
+        document.write("Grade B")
+     }else if (marks >= 50 && marks <= 69){
+        document.write("Grade C")
+     }else if (marks >= 30 && marks <= 49){
+        document.write("Grade D")
+     }else{
+        document.write("Grade E")
+     }
+
+</script>

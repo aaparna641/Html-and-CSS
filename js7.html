@@ -1,0 +1,540 @@
+
+
+<script> 
+
+    function number(){ 
+
+        numbers = [1,2,3,4,5] 
+
+        sum = 0 
+
+        for(i=0;i<numbers.length;i++){ 
+
+            sum=sum+numbers[i] 
+
+        } 
+
+        return sum 
+
+    } 
+
+    result = number() 
+
+    document.write(result + "<br/>") 
+
+ 
+
+    function natural(){ 
+
+        number = Number(prompt("Enter the number")); 
+
+        sum=0 
+
+        for(i=1;i<=number;i++){ 
+
+            sum = sum + i 
+
+ 
+
+        } 
+
+        return sum 
+
+    } 
+
+    result1 = natural() 
+
+    document.write(result1 + "<br/>") 
+
+ 
+
+    function multiple(){ 
+
+        number = Number(prompt("Enter any no")) 
+
+        multiple =[] 
+
+        for(i=1;i<=5;i++){ 
+
+            multiple.push(number*i) 
+
+        } 
+
+        return multiple 
+
+    } 
+
+    result2 = multiple() 
+
+    document.write(result2 +  "<br/>") 
+
+ 
+
+    function reverse(){ 
+
+        number = Number(prompt("Enter any no")) 
+
+        reverse =[] 
+
+        for(i=0;i< number;i++){ 
+
+            reverse.push( number - i) 
+
+        } 
+
+        return reverse 
+
+    } 
+
+    result3 = reverse() 
+
+    document.write(result3 +  "<br/>") 
+
+ 
+
+    function count(){ 
+
+        number = prompt("Enter any no") 
+
+        count = 0 
+
+        i =0 
+
+        while(i < number.length){ 
+
+            count ++ 
+
+            i++ 
+
+        } 
+
+        return count 
+
+    } 
+
+    result4 = count() 
+
+    document.write(result4 +  "<br/>") 
+
+ 
+
+    class BankAccount { 
+
+                   constructor(accountNumber, dateOfOpening, balance, customerName) { 
+
+                      this.accountNumber = accountNumber; 
+
+                      this.dateOfOpening = dateOfOpening; 
+
+                      this.balance = balance; 
+
+                      this.customerName = customerName; 
+
+                      } 
+
+ 
+
+    deposit(amount) { 
+
+        this.balance =this.balance + amount; 
+
+        console.log(`$${amount} has been deposited in your account.`); 
+
+    } 
+
+ 
+
+    withdraw(amount) { 
+
+        if (amount > this.balance) { 
+
+            console.log("Insufficient balance."); 
+
+        } else { 
+
+            this.balance =this.balance - amount; 
+
+            console.log(`$${amount} has been withdrawn from your account.`); 
+
+        } 
+
+    } 
+
+ 
+
+    checkBalance() { 
+
+        console.log(`Current balance is $${this.balance}.`); 
+
+    } 
+
+ 
+
+    printCustomerDetails() { 
+
+        console.log(`Current balance is $${this.balance}.`); 
+
+    } 
+
+} 
+
+ 
+
+ 
+
+const ac1 = new BankAccount(2345, "01-01-2011", 1000, "Toninho Takeo") 
+
+const ac2 = new BankAccount(1234, "11-03-2011", 2000, "Astrid Rugile") 
+
+const ac3 = new BankAccount(2312, "12-01-2009", 3000, "Orli Kerenza") 
+
+const ac4 = new BankAccount(1395, "01-01-2011", 3000, "Luciana Chika") 
+
+const ac5 = new BankAccount(6345, "01-05-2011", 4000, "Toninho Takeo") 
+
+ 
+
+ 
+
+console.log("Customer Details:") 
+
+ 
+
+ac1.printCustomerDetails(); 
+
+ac2.printCustomerDetails(); 
+
+ac3.printCustomerDetails(); 
+
+ac4.printCustomerDetails(); 
+
+ac5.printCustomerDetails(); 
+
+ 
+
+console.log("=============================") 
+
+ac4.printCustomerDetails(); 
+
+ac4.deposit(1000); 
+
+ac4.checkBalance(); 
+
+ac4.withdraw(5000); 
+
+ac4.withdraw(3400); 
+
+ac4.checkBalance(); 
+
+ 
+
+ 
+
+     
+
+ 
+
+class Employee { 
+
+ 
+
+    constructor(emp_name, emp_id, emp_salary, emp_department) { 
+
+        this.emp_name = emp_name; 
+
+        this.emp_id = emp_id; 
+
+        this.emp_salary = emp_salary; 
+
+        this.emp_department = emp_department; 
+
+    } 
+
+ 
+
+    // 2. Change the employee's department 
+
+    emp_assign_department(newDepartment) { 
+
+        this.emp_department = newDepartment; 
+
+    } 
+
+ 
+
+    // 3. Print the employee's details 
+
+    print_employee_details() { 
+
+        console.log(`ID: ${this.emp_id}`); 
+
+        console.log(`Name: ${this.emp_name}`); 
+
+        console.log(`Salary: $${this.emp_salary}`); 
+
+        console.log(`Department: ${this.emp_department}`); 
+
+        console.log("-----------------------"); 
+
+    } 
+
+ 
+
+    // 4. Calculate total salary including potential overtime 
+
+    calculate_emp_salary(hours_worked) { 
+
+        let baseSalary = this.emp_salary; 
+
+ 
+
+        if (hours_worked > 50) { 
+
+            let overtimeHours = hours_worked - 50; 
+
+            let overtimeAmount = overtimeHours * (baseSalary / 50); 
+
+            return baseSalary + overtimeAmount; 
+
+        } 
+
+ 
+
+        return baseSalary; 
+
+    } 
+
+} 
+
+ 
+
+// --- TESTING THE CODE WITH SAMPLE DATA --- 
+
+ 
+
+// Create the employee objects 
+
+const emp1 = new Employee("ADAMS", "E7876", 50000, "ACCOUNTING"); 
+
+const emp2 = new Employee("JONES", "E7499", 45000, "RESEARCH"); 
+
+const emp3 = new Employee("MARTIN", "E7900", 50000, "SALES"); 
+
+const emp4 = new Employee("SMITH", "E7698", 55000, "OPERATIONS"); 
+
+ 
+
+console.log("Initial Employee Details:"); 
+
+emp1.print_employee_details(); 
+
+emp2.print_employee_details(); 
+
+ 
+
+// 1. Testing the department assignment 
+
+console.log("Changing ADAMS's department to IT..."); 
+
+emp1.emp_assign_department("IT"); 
+
+emp1.print_employee_details(); 
+
+ 
+
+// 2. Testing the salary calculation (Normal hours vs Overtime hours) 
+
+console.log(`JONES salary for 45 hours: $${emp2.calculate_emp_salary(45)}`);  
+
+console.log(`JONES salary for 60 hours (with overtime): $${emp2.calculate_emp_salary(60)}`); 
+
+ 
+
+
+ 
+
+class myclass1{ 
+
+    first_name = ""; 
+
+    age = ""; 
+
+    gender = ""; 
+
+ 
+
+    my_function(){ 
+
+        print("Helo SCOPE INDIA") 
+
+    } 
+
+    my_function2(){ 
+
+        PRINT("Hello Friend") 
+
+    } 
+
+ 
+
+} 
+
+ var obj_variable = new myclass1(); 
+
+ obj_variable.first_name = "Sami" 
+
+ obj_variable.my_function() 
+
+ 
+
+document.write("<br/>") 
+
+ class myclass2{ 
+
+    my_function(){ 
+
+        document.write("hello SCOPE INDIA") 
+
+ 
+
+    } 
+
+    my_function2(){ 
+
+        Document.write("hello SCOPE Friend") 
+
+    } 
+
+ } 
+
+ 
+
+ var obj = new myclass2() 
+
+ obj.my_function() 
+
+ 
+
+ document.write("<br/>") 
+
+ 
+
+ 
+
+ 
+
+ class Customer1 { 
+
+    first_name; 
+
+    age; 
+
+    gender; 
+
+ 
+
+    constructor(name, age, gender) { 
+
+        this.first_name = name; 
+
+        this.age = age; 
+
+        this.gender = gender; 
+
+    } 
+
+ 
+
+    view_profile() { 
+
+        let profile = "Customer profile \n" + 
+
+            "Name: " + this.first_name + "\n" + 
+
+            "Age: " + this.age + "\n" + 
+
+            "Gender: " + this.gender; 
+
+        return profile; 
+
+    } 
+
+} 
+
+ 
+
+let name = "Sami Sanu"; 
+
+let age = 21; 
+
+let gender = "Male"; 
+
+ 
+
+let obj1 = new Customer1(name, age, gender); 
+
+let final= obj1.view_profile(); 
+
+document.write(final) 
+
+ 
+
+ document.write("<br/>") 
+
+ 
+
+ 
+
+class Customer2 { 
+
+    constructor(name, age, gender) { 
+
+        this.first_name = name; 
+
+        this.age = age; 
+
+        this.gender = gender; 
+
+    } 
+
+ 
+
+    view_profile() { 
+
+        let profile = "Customer profile <br/>" + 
+
+            "Name: " + this.first_name + "<br/>" + 
+
+            "Age: " + this.age + "<br/>" + 
+
+            "Gender: " + this.gender; 
+
+        return profile; 
+
+    } 
+
+} 
+
+ 
+
+let name1 = "Sami Sanu"; 
+
+let age1 = 21; 
+
+let gender1 = "Male"; 
+
+ 
+
+let obj2 = new Customer2(name1, age1, gender1); 
+
+let final1 = obj1.view_profile(); 
+
+document.write(final1); 
+
+ 
+
+ 
+
+</script> 
+
+ 

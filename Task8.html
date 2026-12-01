@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 8</title>
+</head>
+<body>
+    <style>
+        body{
+            background-color: rgb(2, 64, 8);
+        }
+
+        *{margin: 0;
+          padding: 0;
+          box-sizing: border-box;}
+
+        .container{
+            width: 95%;
+            height: 90%;
+            padding: 0px;
+            margin: 17px;
+            
+        }
+
+        .firstcontainer{
+            display: grid;
+            grid-template-areas: 
+            "one one two"
+            "one one three";
+             gap: 6px;
+            height: 200px;
+        }
+
+        .one{
+            grid-area: one;
+            align-items: center;
+            padding-top: 60px;
+            margin: 0px;
+            background: url(first.webp) center/cover no-repeat;
+            align-content: center;
+            height: 200px;
+
+        }
+
+         .two{
+            grid-area: two;
+            text-align: center;
+            padding-top: 20px;
+            justify-items: center;
+            background-color: darkgoldenrod;
+        }
+
+         .three{
+            grid-area: three;
+            text-align: center;
+             padding-top: 20px;
+            justify-items: center;
+            background-color: darkgoldenrod;
+        }
+
+        .value{
+            font-size: x-large;
+
+        }
+
+        .item{
+            font-size: x-small;
+            font-weight: bold;
+        }
+        
+
+        .name{
+            display: inline;
+            font-size: large;
+            margin:7px;
+            background-color: darkgoldenrod;
+        }
+
+        .comment{
+            display: inline;
+            font-size: x-small;
+            margin:7px;
+            background-color: darkgoldenrod;
+        }
+
+        .navigation{
+            display: grid;
+            margin-top: 10px;
+            grid-template-columns: repeat(5,1fr);
+            gap:7px ;
+        }
+     
+        .navigation div{
+            display: grid;
+            background-color: darkgoldenrod;
+            text-align: center;
+            }
+
+        .secondcontainer{
+            display:grid;
+            margin-top: 10px;
+            grid-template-columns: repeat(4,1fr);
+            gap: 8px;
+
+        }
+
+        .first{
+           background-color: aliceblue;
+           text-align: center;
+           padding: 15px;
+        }
+
+        .icon{
+            font-size: large;
+        }
+
+        .product{
+            font-weight: bold;
+
+        }
+
+        .description{
+            font-size: x-small;
+        }
+        .bottomcontainer{
+            display:grid;
+            margin-top: 10px;
+            grid-template-columns: auto 1fr;
+            gap: 8px;
+            background-color: aliceblue;
+            padding: 0px;
+            align-items: center;
+
+        }
+
+        .image{
+                width: 300px;
+                height: auto;
+        }
+
+        h4{
+            margin-bottom: 20px;
+            font-weight: bold;
+            font-size: small;
+        }
+ 
+        p{
+            font-weight: bold;
+            font-size: x-small;
+        }
+
+
+        
+        button{
+                background-color: darkgoldenrod;
+        }
+
+        .footer{
+            display: grid;
+            text-align: center;
+            background-color: darkgoldenrod;
+            margin-top: 5px;
+            line-height: 1px;
+        
+        }
+
+        .p{
+            
+            text-align: center;
+            font-size: x-small;
+        }
+
+ 
+        
+        
+
+
+    </style>
+
+    <div class="container"> 
+        <div class="firstcontainer">
+        <div class="one"> 
+            <p class="name"> Terry's Taco Joint</p><br/>
+            <p class="comment"> Pretty Great Tacos!</p>
+            </div>
+
+        <div class="two">
+            <p class="value">$1.99</h4>
+            <p class="item">Tacos</p> 
+        </div>
+
+        <div class="three">
+            <p class="value">$3.99</p>
+            <p class="item">Kombucha</p> 
+        </div>
+        </div>
+
+        <div class="navigation">
+            <div> TACOS</div>
+            <div> BEER</div>
+            <div> WINE</div>
+            <div> DESSERT</div>
+            <div> RESERVATIONS</div>
+        </div>
+
+        <div class="secondcontainer">
+            <div class="first">
+             <p class="icon" > 🌮</p>
+             <p class="product"> Tacos</p>
+             <p class="description"> Lorem ipsum dolor sit amet consectrtur adipisicing elit.Animi, assumenda.</p>
+            </div>
+             <div class="first">
+             <p class="icon" > 🍺 </p>
+             <p class="product"> Beer </p>
+             <p class="description"> Lorem ipsum dolor sit amet consectrtur adipisicing elit.Animi, assumenda. </p>
+            </div>
+             <div class="first">
+             <p class="icon" > 🍷</p>
+             <p class="product">Wine </p>
+             <p class="description"> Lorem ipsum dolor sit amet consectrtur adipisicing elit.Animi, assumenda. </p>
+            </div>
+             <div class="first">
+             <p class="icon" > 🎼  </p>
+             <p class="product"> Music </p>
+             <p class="description"> Lorem ipsum dolor sit amet consectrtur adipisicing elit.Animi, assumenda. </p>
+             </div>
+
+        </div>
+        <div class="bottomcontainer">
+            <img src="taco.46o3a_B7l4i0mdeyT8o-ygHaHa" alt="" height="200px">
+            <div>
+                <h4> Featured Taco</h4>
+                <p> Slim Profile,easy to hold and loaded with cheese.</p>
+                <p> This is the one you have been waiting for </p>
+                <button> Learn More ➙</button>
+            </div>
+        </div>
+        <footer class="footer">
+            <p class="name"> Instant Grams</p>
+
+        </footer>
+        
+    
+    </div>
+</body>
+</html>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam</title>
+</head>
+
+<style>
+
+    body{
+        background-color: bisque;
+    }
+
+    .question1{
+        width: 560px;
+        height: 410px;
+        background-color: white;
+        position: relative;
+        top:120px ;
+        left: 300px;
+        border-radius: 10%;
+        border:2px solid black;
+        box-shadow: 1px 2px 2px black;
+    }
+
+
+    .profile{
+
+        display: grid;
+        position: relative;
+        top: 40px;
+        justify-content: center;
+    }
+
+    .card{
+        font-size: xx-large;
+        font-weight:bolder;
+        position: relative;
+        top: 23px;
+        left: 140px;
+
+    }
+
+    .image{
+        display: grid;
+        position: relative;
+        top:103px ;
+        left:25px ;
+        border-radius: 30%;
+
+    }
+
+    .name{
+        position: relative;
+        top: -24px;
+        left: 190px;
+    }
+
+    .profession{
+        position: relative;
+        top: 4px;
+        left: 190px;
+    }
+ 
+    .aboutme{
+        position: relative;
+        top: 29px;
+        left: 190px;
+    }
+
+   .button1 button{
+            position: absolute;
+            top:330px ;
+            left:187px ;
+            border-radius: 80px;
+            border:2px solid #561616;
+            box-shadow: 1px 1px 1px black;
+            cursor: pointer;
+            
+        }
+
+    button:hover{
+            background-color:green;
+        }
+    .bee{
+        align:top;
+    }
+    .one{
+        font-size:larger;
+        font-weight: 300;
+
+    }
+     .two{
+        font-size:larger;
+        font-weight: 300;
+
+    }
+
+     .three{
+        font-size:larger;
+        font-weight: 300;
+
+    }
+
+    .question2{
+        width: 560px;
+        height: 410px;
+        background-color: white;
+        position: absolute;
+        top: 600px;
+        left: 300pxpx;
+        border-radius: 10%;
+        border:2px solid black;
+        box-shadow: 1px 2px 2px black;
+    }
+
+    .card1{
+        font-size: x-large;
+        font-weight:bolder;
+        position: relative;
+        top: 43px;
+        left: 150px;
+
+    }
+
+    .form{
+        display: grid;
+        gap: 30px;
+        position: absolute;
+        top: 110px;
+        left:80px;
+    }
+
+    .button2 button{
+            position: absolute;
+            top:260px ;
+            left:10px ;
+            border-radius: 80px;
+            border:2px solid #561616;
+            box-shadow: 1px 1px 1px black;
+            cursor: pointer;
+            
+        }
+
+         .question3{
+        width: 560px;
+        height: 410px;
+        background-color: white;
+        position: absolute;
+        top: 600px;
+        left: 300pxpx;
+        border-radius: 10%;
+        border:2px solid black;
+        box-shadow: 1px 2px 2px black;
+    }
+
+
+        .table{
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+           
+        }
+
+        .product{
+            padding: 30px;
+            flex: 1;
+            margin: 20px;
+            border: 1px solid black;
+            border-radius: 10%;
+        }
+
+     .new {
+        height:55px ;
+        width:70px ;
+        border-radius:10% ;
+       padding:1px ;
+       box-shadow: 1px 1px 2px black;
+
+     }
+     new:hover{
+        background-color: green;
+     }
+
+
+</style>
+<body>
+    <div class="question1">
+        <div class="profile1">
+            <div class="card"> Profile card </div>
+            <div class="image"><img src="aparna3.jpg" alt="image" width="120px" height="140px"> </div>
+            <div class="name">
+                <label class="one"> Name</label>
+                <input type="text"  placeholder="Aparna"></div>
+            <div class="profession">
+                <label class="two"> Profession</label> 
+                <input type="text" placeholder="Python Full Stack Developer"></div>
+            <div class="aboutme" class="three">
+                <label class="three"> Description</label>
+            <textarea  width="90px" height="60px" placeholder="I am an MSc Mathematics graduate and working as full stack Developer"></textarea></div>
+            <div class="button1"> <button><b> Contact me</b></button></a>
+            </div>
+    </div>
+    </div>
+
+    <div class="question2">
+            <div class="card1"> Registration Form </div>
+            <form  class="form" >
+            <div class="name1"> 
+           <label class="four"> Name</label>
+           <input type="text" placeholder="Enter your name"></div>
+            <div class="email">
+            <label class="five"> Email Address</label> 
+            <input type="email" required>   
+            </div>
+            <div class="phoneno">
+            <label class="six"> Phone no</label>
+            <input type="number"></div>
+            <div class="gender">
+                <label class="gen"> Gender</label>
+                <input type="radio" id="female">
+                <label class="seven"> female</label>
+                <input type="radio" id="male">
+                <label class="seven"> male</label>
+
+            </div>
+            <div class="course">
+                 <label class="eight"> course</label>
+                <select name="course1" >
+                   
+                    <option value="Python">Python         
+                    </option>
+                    <option value="java"> Java</option>
+                </select>
+            </div>
+            <div class="button2"> <button><b> Submit</b></button></a>
+        
+        </form>
+ </div>
+ <div class="question3">
+    <div class="table">
+    <div class="product">
+        <img src="page.jpg" alt="" width="50px" height="50px">
+        <p> page </p>
+        <p> 10/-</p>
+        <button class="new"> Buy now</button>
+    </div >
+    <div class="product">
+       <img src="folding.png" alt="" width="50px" height="50px">
+       <p> book </p>
+        <p> 50/-</p>
+        <button class="new"> Buy now</button>
+
+
+        
+    </div>
+
+
+
+    <div>
+        <div class="product">
+       <img src="hook.jpg" alt="" width="50px" height="50px">
+       <p> book </p>
+        <p> 5/-</p>
+        <button class="new"> Buy now</button>
+
+
+    </div>
+</div>
+ </div>
+    
+</body>
+</html>

@@ -1,0 +1,198 @@
+<html>
+    <button onclick="show()"> Click Me</button>
+
+    <button ondblclick="show1()"> Doubleclick Me</button>
+
+    <div onmouseover="change()" style="width: 150px;
+    height: 30px;background:lightblue;"> Move Mouse Here</div>
+
+    <div onmouseout="show2()" style="width: 150px;
+    height: 30px;background:lightpink;"> Move Mouse out</div>
+
+    <div onmousemove="move()" style="width: 150px;
+    height: 30px;background:lightgreen;"> Move Mouse </div>
+
+    <button onmouseup="show3()"> Release Mouse Button</button>
+
+    <div onwheel="scrolling()" style="
+    height: 30px;background:lightred;"> Scroll Mouse Wheel Here </div>
+
+    <div oncontextmenu="rightclick()"> Right Click Here</div>
+
+    <input type="text" onkeydown="keydown()">
+    <input type="text" onkeypress="keypress()">
+    <input type="text" onkeyup="keyup()">
+
+    <button onclick="window.print()"> Print</button>
+    <button onclick="window.print()"> Print</button>
+
+    <form onsubmit="submitform()">
+        <input type="text" required>
+        <button>Submit👀</button>
+    </form>
+
+    <input type="text" onfocus="focusinput()">
+
+    <input type="text" onblur="blurinput()">
+
+    <select onchange="changed()">
+        <option > Apple</option>
+        <option > Orange</option>
+    </select>
+
+    <input type="text" oninput="typing()">
+
+    <form>
+        <input type="email" required oninvalid="invalidinput()">
+        <button>Submit👀</button>
+    </form>
+
+    <input type="search" onsearch="searching()">
+
+    <input type="text" value="Select this text" onselect="selected()">
+
+    <form onreset="resetform()">
+        <input type="text">
+        <button type="reset">Reset</button>
+    </form>
+
+
+
+</html>
+<script>
+    function show(){
+        alert('Button Clicked')
+    }
+
+    function show1(){
+        alert('Button Doubleclicked')
+    }
+
+     function change(){
+        alert('Mouse Entered')
+    }
+
+     function show2(){
+        alert('Mouse left')
+    }
+
+    function move(){
+        alert('Mouse moving')
+    }
+
+     function show3(){
+        alert('Mouse button released')
+    }
+
+    function scrolling(){
+        alert('Mouse Wheel Used')
+    }
+
+     function rightclick(){
+        alert('Right Click detected')
+    }
+
+
+
+
+
+    
+    function keydown(){
+        console.log("Key down")
+    }
+
+    function keypress(){
+        console.log("Key press")
+    }
+
+    function keyup(){
+        console.log("Key released")
+    }
+
+
+
+
+
+   
+    window.onpagehide = function(){
+        alert("Leaving the page")
+    }
+
+     window.onpageshow = function(){
+        alert("Page opened")
+    }
+
+     window.onload = function(){
+        alert("Page loaded")
+    }
+
+     window.onunload = function(){
+        alert("Page closed")
+    }
+
+     window.onbeforeunload = function(){
+        return "Do you want to leave??"
+    }
+
+     window.onerror = function(){
+        alert("JavaScript error")
+    }
+    abc() //undefined function
+
+    window.ononline = function(){
+        alert("Internet connected")
+    }
+
+    window.onoffline = function(){
+        alert("Internet disconnected")
+    }
+
+     window.onafterprint = function(){
+        alert("Printing Completed")
+    }
+
+     window.onbeforeprint = function(){
+        alert("Printing Started")
+    }
+
+
+
+
+
+    function submitform(){
+        alert("Form submitted")
+    }
+
+    function focusinput(){
+        console.log("Input focused")
+    }
+
+    function blurinput(){
+        alert("Form submitted")
+    }
+
+    function changed(){
+        alert("Selection Changed")
+    }
+
+    function typing(){
+        console.log("Typing...")
+    }
+
+    function invalidinput(){
+        alert("Invalid Email")
+    }
+
+    function searching(){
+        alert("Searching Performed")
+    }
+
+    function selected(){
+        alert("Text Selected")
+    }
+
+    function resetform(){
+        alert("Form reset")
+    }
+
+</script>

@@ -1,0 +1,231 @@
+<html>
+    <h1>Register</h1>
+    <form id="form_register" onsubmit="return validateform()">
+        <label for="full_name">Name</label>
+        <input type="text" placeholder="Enter your name" id="full_name"><br/><hr>
+
+        <label id="gender_label">Gender</label><br/>
+        <label for="male">Male </label>
+        <input type="radio" name="gender" id="male" value="Male">
+        <label for="female">Female </label>
+        <input type="radio" name="gender" id="female" value="Female">
+        <label for="others">Others </label>
+        <input type="radio" name="gender" id="others" value="others"><br/><hr>
+
+        <label for="area_of_interest" id="interest_label">Area of Interest</label><br/>
+        <select name="area_of_interest" id="area_of_interest" multiple>
+            <option value="Games">Playing Games</option>
+            <option value="Music">Listening Music</option>
+            <option value="Movies">Watching Movies</option>
+        </select>
+    </form>
+
+    <input type="submit" value="Click to Register" form="form_register">
+
+    <h1>JS Selector</h1>
+    <label for="color_select"> Select Color</label>
+    <select  id="color_select">
+        <option value="red">Red</option>
+        <option value="green">Green</option>
+        <option value="blue">Blue</option>
+    </select>
+    <input type="button" onclick="setcolor()" value="set color">
+    <div id="box" style="border: 3px solid gray;margin: 15px;padding: 10px;">Color Box</div>
+    <br/>
+    <input type="button" onclick="getcolor()" value="Get Color of Color Box"><br/><br/>
+
+    <h1 id="pageheading"> A great job with HTML attributes</h1><br/>
+
+    <h1>Changing Image on a button</h1>
+    <img src="folding.png" alt="folding" id="myimage"><br/>
+    <button onclick="changeimage()">Show New Image</button>
+
+    <div id="container" style="border: 3px solid yellow;
+    margin: 10px;padding: 10px;">Paragraph Container</div>
+    <button id="add">Add P tag +</button>
+    <button id="remove">Remove p tag -</button>
+
+    <div class="parent" style="width: 60%;margin: 20px;">Parent Element 
+        <div id ="child" style="background: yellow;width: 40%;margin: 20px;">The Child Element</div>
+    </div> <br/>
+
+    <div class="parent1" style="background: lightblue;width: 80%;"> Grand Parent Element
+        <div class="parent1" style="background: yellow;width: 60%;margin: 20px;">Parent Element
+              <div id="child1" style="background: yellow;width: 40%;margin: 20px;">The child Element</div>
+        </div>
+    </div>
+    <br/>
+    <div id="parent2">
+        <label >First Child Element</label>
+        <input type="text" value="Content inside the second child element">
+        <input type="text" value="Content inside the fourth child element">
+    </div>
+    <br/>
+
+    <ul id="parent3" >
+        <li>First Child</li>
+        <li>Second Child</li>
+        <li>Third Child</li>
+    </ul>
+    <br/>
+
+    <ul id="parent4" >
+        <li>First Child</li>
+        <li>Second Child</li>
+        <li>Third Child</li>
+    </ul>
+    <br/>
+
+    <div id="container1">
+       <h1>Big Brother</h1>
+       <h2>Sister</h2>
+       <h3>Small Brother</h3>
+    </div>
+
+</html>
+
+<style>
+    *{
+        box-sizing: border-box;
+        margin: 5px;
+    }
+    form >label{
+        font-weight: bold;
+    }
+
+    .textcolor{
+        color: gold;border: 2px dotted green;padding: 5px;
+    }
+
+    img{
+        height: 150px;
+        width: auto;
+    }
+</style>
+
+<script>
+
+    //validate and submit form
+    function validateform(){
+        let submitform =  true
+        let formObj = document.forms[0]
+        let full_name = formObj.full_name.value
+        let gender = formObj.gender.value
+        let interest_areas = Array.from(formObj.area_of_interest.options).filter(options =>
+            options.selected).map(options => options.value)
+        
+        if(full_name.trim() == ""){
+            formObj.full_name.previousElementSibling.style.color = "red"
+            submitform = false
+        }else{
+            formObj.full_name.previousElementSibling.style.color = "#000"
+        } 
+        
+        if(gender.length <1){
+            submitform = false
+            document.getElementById("gender_label").style.color = "red"
+        }else{
+            document.getElementById("gender_label").style.color = "#000"
+        }
+
+        if(area_of_interest.length<1){
+            submitform = false
+            document.getElementById("area_of_interest").style.color = "red"
+        }else{
+            document.getElementById("area_of_interest").style.color = "#000"
+        }
+
+        let formData = "Name:" + full_name + "\n"
+        "Gender:" + gender + "\n"
+        "Area of Interest:" + area_of_interest +"\n"
+
+        if(submitform){
+            alert(formData + "The form is Submitting...")
+            return true;
+        }else{
+            return false
+        }
+
+    }
+
+    //color selector
+
+    function getcolor(){
+        let box_color = document.getElementById("box").style.background
+        alert("The box background color is " + box_color)
+        if(!box_color)box_color = ":Color not found";
+        
+    }
+
+    function setcolor(){
+        let new_color = document.getElementById("color_select").value
+        document.getElementById("box").style.backgroundColor = new_color
+    }
+
+    //new attribute
+
+    var newattribute = document.createAttribute("class")
+    newattribute.value = "textcolor"
+    document.getElementById("pageheading").setAttributeNode(newattribute)
+
+    //update existing
+    function changeimage(){
+        document.getElementById("myimage").setAttribute("src","flowers.webp")
+        document.getElementById("myimage").setAttribute("alt","The new Image")
+    }
+
+    //create and remove HTML elements
+    let count = 1
+    document.getElementById("add").addEventListener("click",function(){
+        var ptag = document.createElement("p")
+        ptag.innerHTML = "You added me!" + count
+        ptag.style.backgroundColor = "green";ptag.style.color = "white"
+        ptag.style.width = "80%";ptag.style.padding = "10px"
+        document.getElementById("container").appendChild(ptag)
+        count ++
+    })
+        document.getElementById("remove").addEventListener("click",function(){
+            document.getElementById("container").removeChild(container.children[0])
+        })
+   
+   //upwards
+   //parentnode
+    let thechild = document.getElementById("child")
+    let theclosestparent = thechild.parentElement
+    alert(theclosestparent.nodeName)
+    if(theclosestparent){
+        theclosestparent.style.background = "green"
+        theclosestparent.innerHTML +="found the parent"
+    } //div
+ 
+    //closest
+     let theChild = document.getElementById("child1")
+     let theClosestparent = thechild.closest(".parent1")
+     if(theClosestparent)theClosestparent.style.backgroundColor = "green" //div
+
+     //downwards
+     //children
+     let childobject = document.getElementById("parent2").children
+     alert("Total children:" + childobject.length) //3
+     alert(childobject[1].value) //second child element
+     alert("Third child tag name" + childobject[2].tagName) //input
+
+    //firstchild
+     let childobject1 = document.querySelector("#parent3").firstChild
+     alert(childobject1.textContent) //space
+     childobject1.innerHTML = "<b> NEW First Child"
+
+    //lastchild
+     let childobject2 = document.querySelector("#parent4").lastChild
+     alert(childobject2.textContent) //space
+     childobject2.innerHTML = "<b> NEW Last Child"
+ 
+    //sideways
+    let nextsibling = document.querySelector("h2").nextElementSibling
+    let prevsibling = document.querySelector("h2").previousElementSibling
+    alert(nextsibling.innerText) //small brother
+    alert(prevsibling.innerHTML) //big brother
+    nextsibling.style.color = "orange"
+    prevsibling.style.color = "pink"    
+
+</script>

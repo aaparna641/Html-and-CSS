@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        body {
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* --- DESKTOP STYLES --- */
+.container1, .container2, .container3, .container4, .container5, .container6 {
+    width: 95%;
+    height: 600px;
+    margin: 30px auto;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    box-sizing: border-box;
+}
+
+.container1 { background-image: url(diary.jpg); z-index: 1; }
+.container2 { background-image: url(background1.jpg); height: 700px; z-index: 19; }
+.container3 { background-image: url(background2.jpg); z-index: 22; }
+.container4 { background-image: url(background1.jpg); z-index: 23; }
+.container5 { background-image: url(background3.jpg); z-index: 24; }
+.container6 { background-image: url(background1.jpg); z-index: 25; }
+
+/* Navigation */
+ul {
+    flex-direction: row;
+    position: fixed;
+    top: 55px;
+    left: 610px;
+    z-index: 99;
+    margin: 0;
+    padding: 0;
+}
+
+.navlink {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.navlink li a {
+    color: black;
+    text-decoration: overline;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.navlink li a:hover {
+    color: aquamarine;
+}
+
+/* Container 1 Items */
+.text {
+    display: inline;
+    font-family: 'playfair display', Georgia, 'Times New Roman', Times, serif;
+    font-size: 165px;
+    font-weight: 500;
+}
+
+.textone {
+    display: inline;
+    color: white;
+    position: absolute;
+    left: 220px;
+    top: 95px;
+    z-index: 2;
+    animation: slide1 1s ease 1 reverse;
+}
+
+@keyframes slide1 {
+    from { transform: translateX(0px); }
+    to { transform: translateX(40px); }
+}
+
+.texttwo {
+    display: inline;
+    color: black;
+    position: absolute;
+    left: 635px;
+    top: 95px;
+    z-index: 3;
+    animation: slide2 1s ease 1 reverse;
+}
+
+@keyframes slide2 {
+    from { transform: translateX(40px); }
+    to { transform: translateX(0px); }
+}
+
+.box2 {
+    width: 120px;
+    height: 150px;
+    position: absolute;
+    top: 50px;
+    left: 150px;
+    z-index: 4;
+    background-color: white;
+    transform: rotateZ(10deg);
+    box-shadow: 4px 3px 3px black;
+    transition: transform 0.3s ease;
+}
+
+.container1 p {
+    position: absolute;
+    top: 115px;
+    left: 18px;
+    z-index: 5;
+    color: black;
+}
+
+.box2:hover {
+    transform: perspective(650px) rotateY(20deg);
+}
+
+.text1 {
+    width: 200px;
+    height: 30px;
+    font-size: 22px;
+    font-weight: bold;
+    font-style: oblique;
+}
+
+.textthree {
+    color: white;
+    background-color: rgb(16, 113, 113);
+    position: absolute;
+    top: 270px;
+    left: 215px;
+    z-index: 6;
+    transform: rotateZ(-10deg);
+}
+
+.box3 {
+    width: 140px;
+    height: 175px;
+    position: absolute;
+    top: 425px;
+    left: 825px;
+    z-index: 7;
+    background-color: white;
+    transform: rotateZ(0deg);
+    box-shadow: 3px 3px 3px black;
+}
+
+.textfour {
+    font-style: oblique;
+    position: absolute;
+    top: -27px;
+    left: 17px;
+    color: black;
+    font-size: x-large;
+    font-weight: 600;
+    z-index: 9;
+}
+
+.image2 {
+    filter: grayscale(100%);
+    position: absolute;
+    z-index: 8;
+    top: 18px;
+    left: 6px;
+}
+
+.textfive {
+    font-style: oblique;
+    position: absolute;
+    top: 126px;
+    left: 20px;
+    color: black;
+    font-size: x-large;
+    font-weight: 600;
+    z-index: 10;
+}
+
+.textsix {
+    position: absolute;
+    font-style: italic;
+    z-index: 14;
+    top: 455px;
+    left: 363px;
+    font-size: xx-small;
+    transform: rotateZ(-7deg);
+}
+
+.image3 {
+    position: absolute;
+    top: 455px;
+    left: 345px;
+    z-index: 13;
+    transform: rotateZ(-7deg);
+}
+
+.box5 {
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    top: 495px;
+    left: 310px;
+    background-color: white;
+    z-index: 14;
+    transform: rotateZ(5deg);
+}
+
+.image4 {
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    z-index: 15;
+}
+
+.textseven {
+    position: absolute;
+    top: 110px;
+    left: 700px;
+    z-index: 16;
+    color: black;
+}
+
+.button1 button {
+    position: absolute;
+    top: 230px;
+    left: 850px;
+    z-index: 17;
+    border-radius: 80px;
+    border: 2px solid #561616;
+    box-shadow: 1px 2px 1px black;
+    cursor: pointer;
+}
+
+.button1 button:hover {
+    background-color: #561616;
+    color: white;
+}
+
+.hook {
+    position: absolute;
+    top: 25px;
+    left: 160px;
+    font-size: xx-large;
+    z-index: 18;
+    transform: rotateZ(30deg);
+}
+
+/* Container 2 Styles */
+.container2 h5 {
+    position: relative;
+    top: 15px;
+    left: 30px;
+    color: white;
+    font-size: x-large;
+    margin: 0;
+}
+
+.image5 {
+    position: absolute;
+    top: 336px;
+    left: 70px;
+    z-index: 20;
+    filter: grayscale(100%);
+}
+
+.image6 {
+    position: absolute;
+    top: 34px;
+    left: 70px;
+    z-index: 21;
+}
+
+.image7 {
+    position: absolute;
+    top: 220px;
+    left: 90px;
+    z-index: 22;
+}
+
+.texteight {
+    font-style: oblique;
+    position: absolute;
+    top: 80px;
+    left: 410px;
+    color: white;
+    margin: 0;
+}
+
+.textnine {
+    font-style: oblique;
+    position: absolute;
+    top: 160px;
+    left: 410px;
+    color: white;
+    text-align: justify;
+    max-width: 490px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Container 3 - Skills Desktop Base */
+#skills h5 {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: Impact, sans-serif;
+    font-size: 28px;
+    color: black;
+    margin: 0;
+}
+
+#skills .images {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding-top: 150px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.skill1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.skill1 p {
+    position: relative;
+    top: auto;
+    left: auto;
+    color: black;
+    font-family: Impact, sans-serif;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* Container 4 - Projects Desktop Base */
+.container4 h5 {
+    position: absolute;
+    font-family: fantasy;
+    font-size: x-large;
+    top: 15px;
+    left: 100px;
+    color: white;
+    margin: 0;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 120px 50px 50px 50px;
+    gap: 25px;
+}
+
+.first {
+    background-color: aliceblue;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 4px 3px 3px black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    transition: background-color 0.3s;
+}
+
+.first:hover {
+    background-color: #561616;
+    color: white;
+}
+
+.first p {
+    position: relative;
+    top: auto;
+    left: auto;
+    color: inherit;
+    margin: 10px 0 0 0;
+}
+
+.first .name1, .first .name2, .first .name3 {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.first .description1, .first .description2 {
+    font-size: 12px;
+    margin-top: 8px;
+    line-height: 1.3;
+}
+
+/* Container 5 - Contact Desktop Base */
+.container5 h3 {
+    position: absolute;
+    font-family: cursive;
+    font-size: 35px;
+    top: 25px;
+    left: 100px;
+    font-weight: 600;
+    color: black;
+    margin: 0;
+}
+
+.box6 {
+    width: 500px;
+    height: 350px;
+    background: #561616;
+    position: absolute;
+    top: 150px;
+    left: 135px;
+    z-index: 5;
+    filter: drop-shadow(2px 2px 2px black);
+}
+
+.box7 {
+    width: 115px;
+    height: 115px;
+    position: absolute;
+    top: -16px;
+    left: 441px;
+    background-color: rgb(120, 66, 66);
+    z-index: 6;
+    transform: rotateZ(-13deg);
+    filter: drop-shadow(2px 2px 2px black);
+    animation: slide5 1s ease-in-out infinite alternate;
+}
+
+@keyframes slide5 {
+    from { transform: translateX(0px) rotateZ(-13deg); }
+    to { transform: translateX(20px) rotateZ(-13deg); }
+}
+
+.image15 {
+    position: absolute;
+    top: 9px;
+    left: 7px;
+}
+
+.mee {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 400px;
+    position: absolute;
+    top: 170px;
+    left: 185px;
+    z-index: 10;
+}
+
+.detail {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.detail label {
+    color: white;
+    font-weight: bold;
+}
+
+.detail input, .detail textarea {
+    flex-basis: 65%;
+    padding: 6px 10px;
+    border: 1px solid #7d6262;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.detail textarea {
+    height: 80px;
+    resize: none;
+}
+
+.button2 button {
+    float: right;
+    border-radius: 40px;
+    border: 2px solid #561616;
+    box-shadow: 1px 2px 1px black;
+    cursor: pointer;
+    padding: 8px 16px;
+}
+
+.socialmedia {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: absolute;
+    top: 150px;
+    right: 150px;
+    z-index: 10;
+}
+
+/* Container 6 - Last Page Desktop */
+.container6 .last {
+    position: absolute;
+    top: 200px;
+    left: 100px;
+    color: white;
+    font-size: 60px;
+    font-style: italic;
+    font-weight: 600;
+    margin: 0;
+}
+
+.container6 .last1 {
+    position: absolute;
+    top: 300px;
+    left: 105px;
+    color: white;
+    font-style: italic;
+    margin: 0;
+    font-size: 20px;
+}
+
+.container6 a {
+    color: aliceblue;
+    text-decoration: none;
+}
+
+/* ====================================================
+   === ULTIMATE RESPONSIVE MEDIA QUERY (<= 1024px) ===
+   ==================================================== */
+@media screen and (max-width: 1024px) {
+
+    /* Keep the custom notebook margins and widths to match pages 1 & 2 */
+    .container1, .container2, .container3, .container4, .container5, .container6 {
+        width: 95% !important;
+        margin: 30px auto !important;
+        height: 720px !important; /* Perfect uniform height for all notebook sections */
+        border-radius: 12px !important;
+        overflow: hidden !important;
+    }
+
+    /* Force background images to behave correctly */
+    .container3 picture img,
+    .container4 picture img,
+    .container5 picture img,
+    .container6 picture img {
+        position: absolute !important;
+        top: 0 !important;
+        left: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        z-index: -1 !important;
+    }
+
+    /* --- SECTION 3: SKILLS PORTRAIT NOTEBOOK LAYOUT --- */
+    #skills h5 {
+        position: relative !important;
+        top: 30px !important;
+        left: auto !important;
+        transform: none !important;
+        text-align: center !important;
+        font-size: 32px !important;
+        margin-bottom: 20px !important;
+    }
+
+    #skills .images {
+        display: grid !important;
+        grid-template-columns: repeat(4, 1fr) !important;
+        gap: 35px 10px !important;
+        padding-top: 50px !important;
+        width: 90% !important;
+        margin: 0 auto !important;
+    }
+
+    .skill1 img {
+        max-height: 70px !important;
+        width: auto !important;
+    }
+
+    .skill1 p {
+        font-size: 11px !important;
+        line-height: 1.2 !important;
+    }
+
+    /* --- SECTION 4: PROJECTS PORTRAIT NOTEBOOK LAYOUT --- */
+    .container4 {
+        height: 800px !important; /* Extra height to fit all 3 cards vertically inside the book page */
+    }
+
+    .container4 h5 {
+        position: relative !important;
+        top: 25px !important;
+        left: auto !important;
+        text-align: center !important;
+        font-size: 28px !important;
+        margin-bottom: 30px !important;
+    }
+
+    .projects {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 20px !important;
+        padding: 20px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+    .first {
+        width: 85% !important;
+        height: auto !important;
+        padding: 15px !important;
+        box-sizing: border-box !important;
+    }
+
+    .first p {
+        font-size: 11px !important;
+    }
+
+    .first .name1, .first .name2, .first .name3 {
+        font-size: 13px !important;
+        margin-top: 5px !important;
+    }
+
+    .first .description1, .first .description2 {
+        display: none !important; /* Hides descriptions on small screens to keep project cards elegant inside the notebook layout */
+    }
+
+    /* --- SECTION 5: CONTACT ME PORTRAIT NOTEBOOK LAYOUT --- */
+    .container5 h3 {
+        position: relative !important;
+        top: 25px !important;
+        left: auto !important;
+        text-align: center !important;
+        font-size: 32px !important;
+        margin-bottom: 35px !important;
+    }
+
+    .box6 {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        width: 85% !important;
+        height: auto !important;
+        margin: 0 auto !important;
+        padding: 30px 15px !important;
+        box-sizing: border-box !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        border-radius: 12px !important;
+    }
+
+    .box7 {
+        display: none !important; /* Clean up overlaps */
+    }
+
+    .mee {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 !important;
+    }
+
+    .detail {
+        margin-bottom: 12px !important;
+    }
+
+    .detail label {
+        font-size: 13px !important;
+    }
+
+    .detail input, .detail textarea {
+        flex-basis: 65% !important;
+    }
+
+    .button2 button {
+        width: 100% !important;
+        margin-top: 10px !important;
+    }
+
+    .socialmedia {
+        position: relative !important;
+        top: auto !important;
+        right: auto !important;
+        display: flex !important;
+        flex-direction: row !important;
+        justify-content: center !important;
+        gap: 15px !important;
+        margin-top: 30px !important;
+        width: 100% !important;
+    }
+
+    .socialmedia img {
+        width: 45px !important;
+        height: 45px !important;
+    }
+
+    /* --- SECTION 6: THANK YOU PORTRAIT NOTEBOOK LAYOUT --- */
+    .container6 {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        text-align: center !important;
+    }
+
+    .container6 .last {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        font-size: 36px !important;
+        margin-bottom: 10px !important;
+    }
+
+    .container6 .last1 {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        font-size: 16px !important;
+    }
+}
+    </style>
+    <div class="container1">
+        <picture>
+            <source media="(max-width:600px)" srcset="diary.jpg">
+            <source media="(max-width:1200px)" srcset="diary.jpg">
+            <img src="diary.jpg" >
+
+        </picture>
+
+        <nav class="navbar">
+        <ul class="navlink">
+            <li> <a href="#home"> Home</a></li>
+            <li> <a href="#aboutme"> About me</a></li>
+            <li> <a href="#skills"> Skills</a></li>
+            <li> <a href="#projects"> Projects</a></li>
+            <li> <a href="#contactme"> Contact Me</a></li>
+        </ul>
+    </nav>
+
+    <div class="text">
+        <p class="textone"> port</p>
+        <p class="texttwo"> folio</p>
+    </div>
+    <div class="box2">
+        <div class="hook1"></div>
+        <img src="aparna1.jpg" alt="aparna" height="130px" width="120px" class="imag1">
+        <p> call me apsss!!!</p>
+    </div>
+    <div class="text1">
+        <p class="textthree"> FRONTEND DEVELOPER</p>
+    </div>
+    <div class="box3">
+         <div icon2="hook2">  </div>
+        <p class="textfour"> Full stack
+        </p>
+        <img src="aparna3.jpg" alt="aparna" height="140px" width="130px" class="image2">
+        <p class="textfive">Developer</p>
+
+    </div>
+
+    <div class="box4">
+       <img src="page.jpg" alt="page" height="80px" width="120px" class="image3">
+       <p class="textsix"> <q>Building innovative web <br/>solutions with python <br/>
+        and modern <br/>full-stack technologies</q></p>
+      <div class="box5"> <img src="folding.png" alt="folding" height="50px" width="50px" class="image4"></div>
+    </div>
+    <div class="textseven">
+        <h3> <b>HELLO I'm Aparna</b></h3>
+        <b>"Hi, I'm 
+        <br/> training to become a  <br/> Python Full-Stack Developer.</b></div>
+      <div class="button1"> <a href="#contactme"> <button><b>Say Hii!</b></button></a>
+
+    </div>
+
+    <div class="hook"> 📎
+
+    </div>
+    </div>
+
+    <div class="container2" id="aboutme">
+        
+        <picture>
+            <source media="(max-width:600px)" srcset="background1.jpg">
+            <source media="(max-width:1200px)" srcset="background1.jpg">
+            <img src="background1.jpg">
+
+        <h5> Greetings</h5>
+        
+    
+        <div class="image section">
+            <h5> Greetings</h5>
+            <img src="aparna4.jpg" alt="aparna" height="250px" width="200px" class="image5">
+            <img src="aparna5.jpg" alt="aparna" height="250px" width="200px" class="image6">
+            <img src="aparna6.jpg" alt="aparna" height="250px" width="200px" class="image7" title="itss me">
+
+        </div>
+        <div>
+            <h2 class="texteight"> Aparna Amritha Rajan</h2>
+            <p class="textnine"> An M.Sc. Mathematics graduate with a strong analytical mindset
+                and a growing passion for software development. I am currently
+                learning Python Full Stack Development and building responsive
+                web applications using HTML and CSS, while continuously
+                improving my skills in Python, JavaScript, SQL, and backend technologies.<br/><br/>
+
+                I enjoy solving real-world problems through code and creating clean,
+                responsive, and user-friendly web interfaces. As part of my learning journey,
+                I am actively developing personal projects and building a professional
+                portfolio to strengthen my practical knowledge and showcase my progress.<br/><br/>
+
+                I am a quick learner who is eager to explore new technologies and continuously
+                improve my technical skills. My goal is to begin my career as a Python Full
+                Stack Developer, contribute to meaningful projects, and grow into a 
+                software professional who delivers reliable and efficient solutions.</p>
+        </div>
+        </picture>
+    </div>
+    <div  class="container3" id="skills">
+       <picture>
+            <source media="(max-width:600px)" srcset="background2.jpg">
+            <source media="(max-width:1200px)" srcset="background2.jpg">
+            <img src="background2.jpg" >
+            </picture>
+
+        
+       
+    <h5> Skills </h5>
+    <div class="images">
+        <div class="skill1">
+          <img src="html.png" alt="html" height="100px" width="80px">
+          <p class="text12_1"> HTML<br/>(structure)</p>
+        </div>
+        <div class="skill1">
+          <img src="css-3.png" alt="html" height="100px" width="80px">
+          <p class ="text12_2"> CSS <br/>(styling)</p>    
+        </div>
+
+        <div class="skill1">
+            <img src="java-script.png" alt="html" height="100px" width="80px">
+            <p class="text12_3"> JavaScript <br/> (make functional)</p>
+        </div>
+
+        <div class="skill1">
+            <img src="python.png" alt="html" height="100px" width="80px">
+            <p class="text12_4"> python <br/> (back-end)</p>
+        </div>
+
+         <div class="skill1">
+            <img src="sql-server.png" alt="html" height="100px" width="80px">
+            <p class="text12_5">  SQL<br/> (database)</p>
+        </div>
+
+        <div class="skill1">
+            <img src="library.png" alt="html" height="100px" width="80px">
+            <p class="text12_6">  REACT.JS <br/> (attractive front-end)</p>
+        </div>
+
+        <div class="skill1">
+            <img src="django.png" alt="html" height="100px" width="80px">
+            <p class="text12_7">  Django<br/> (Backend)</p>
+        </div>
+    
+    </div>
+  
+    </div>
+    <div class="container4" id="projects">
+        <!-- <picture>
+            <source media="(max-width:600px)" srcset="background1.jpg">
+            <source media="(max-width:1200px)" srcset="background1.jpg">
+            <img src="background1.jpg" >
+
+        </picture> -->
+     <h5> Projects. </h5>
+     
+     <div class="projects">
+            <div class="first">
+             <img src="face-scanner.png" alt="face" class="icone11" height="50px" width="50px">
+             <p class="name1"> Face recognition using Eigenfaces</p>
+             <p class="description1"> Technologies: Python, PCA, OpenCV, NumPy
+              Developed a face recognition system using the Eigenfaces method based on Principal Component Analysis (PCA) for facial feature extraction and identification.</p>
+            </div>
+             <div class="first">
+             <img src="excel.png" alt="excel" class="icone12" height="50px" width="50px">
+             <p class="name2"> Excel data analysis Dashboard </p>
+             <p class="description2"> Technologies: Microsoft Excel, Pivot Tables, Charts
+   Analyzed datasets using Excel and created interactive charts and dashboards to identify trends and support data-driven decision-making. </p>
+            </div>
+             <div class="first">
+             <img src="coming-soon.png" alt="comingsoon" class="icone13" height="50px" width="50px">
+             <p class="name3">Coming Soon!!!!!!🤖</p>
+            </div>
+     </div>
+    </div>
+
+    <div class="container5" id="contactme">
+        <!-- <picture>
+            <source media="(max-width:600px)" srcset="background3.jpg">
+            <source media="(max-width:1200px)" srcset="background3.jpg">
+            <img src="background3.jpg" >
+
+        </picture> -->
+        <h3>Contact Me!</h3>
+        <div class="box6">
+             <div class="box7"> 
+                <img src="folding.png" alt="folding" height="99px" width="99px" class="image15"></div>
+             </div>
+
+             <div class="mee">
+                      <div class="detail">
+                      <label >Name</label>
+                      <input type="text"  name="name4" required>
+                      </div>
+  
+                      <div class="detail">
+                      <label >Phone No</label>
+                      <input type="number" name="number" required>
+                      </div>
+  
+                      <div class="detail">
+                      <label for="email">Email Address</label>
+                      <input type="email" name="email" required>
+                     </div>
+  
+                      <div class="detail">
+                      <label for="message">Message</label>
+                      <textarea  name="message"></textarea>
+                      </div>
+                      
+                      <div class="button2"> <button><b>Submit👀</b></button>
+             </div>
+
+        </div>
+        
+        <div class="socialmedia">
+          <div><a href="tel:8078847990" target="_top">
+         <img src="call.png" alt="call" height="70px" width="70px"></a></div>
+          <div><a href="mailto:aaparna641@gmail.com" target="_top">
+         <img src="mail.png" alt="mail"  height="70px" width="70px"></a></div>
+          <div><a href="tel:8078847990" target="_blank">
+        <img src="call.png" alt="message"  height="70px" width="70px"></a></div>
+          <div><a href="https://www.instagram.com/_apar_na_x/" target="_blank">
+         <img src="instagram1.png" alt="instagram"  height="70px" width="70px" ></a></div>
+
+        </div>
+    </div>
+    <div class="container6" >
+        <picture>
+            <source media="(max-width:600px)" srcset="background1.jpg">
+            <source media="(max-width:1200px)" srcset="background1.jpg">
+            <img src="background1.jpg" >
+
+        </picture>
+      <p class="last"> Thankyouuuu!</p>
+      <p class="last1"><a href="mailto:aaparna641@gmail.com" target="_blank"> aaparna641@gmail.com </a> </p>
+
+    </div>
+</body>
+
+    
+
+</html>

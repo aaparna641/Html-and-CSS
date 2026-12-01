@@ -1,0 +1,92 @@
+<script>
+
+    var furniture = ["chair","wardrobe","table","stool"];
+    for(index in furniture){
+        document.write(furniture[index]+ "<br/>")
+    }
+    document.write("<br>")
+
+    furniture.forEach((value,key) =>{
+        document.write(key + ":"+ value + "<br>")
+    })
+    document.write("<br>")
+
+    for(value of furniture){
+        document.write(value + "<br/>")
+    }
+    document.write("<br>")
+
+    const numbers = [10,20,30];
+    let new_numbers = numbers.map((x)=> x*10)
+    document.write(new_numbers)
+    
+    document.write("<br>")
+
+    var list1 =[10,20,25,30,35];
+    var list2 = [40,45,60,75,90];
+    var result_list = []
+    for(i=0; i<list1.length; i++){
+    if(list1[i] % 2 != 0 ){
+        result_list.push(list1[i])
+    }
+    }
+    for(i=0; i<list2.length; i++){
+    if(list2[i] % 2 == 0){
+        result_list.push(list2[i])
+    }
+    }  
+    document.write(result_list );
+
+    document.write("<br>")
+    
+
+    var students = [
+        { name:"david",marks:80},
+        { name:"vinod",marks:77},
+        { name:"divya",marks:88},
+        { name:"ishitha",marks:95},
+        { name:"thomas",marks:68}
+    ];
+       var total_marks = 0 
+       for(student of students){
+         total_marks = student.marks + total_marks
+
+       }
+       var average_marks = total_marks/students.length
+       document.write("Average Marks:" + average_marks + "<br/>") 
+       
+
+        if(average_marks < 60){
+            document.write( "E")
+        }else if(average_marks <70 ){
+            document.write("D")
+        }else if(average_marks < 80 ){
+            document.write("C")
+        }else if(average_marks < 90 ){
+            document.write("B")
+        }else if(average_marks < 100 ){
+            document.write("A")
+        }
+
+       document.write("<br>")
+
+       var sum = 0
+       for(i=0;i<1000;i++){
+        if( i%3==0 || i%5==0 ){
+            sum = sum + i;
+        }
+       }
+       document.write("Sum of numbers multiply by 3 and 5:  " + sum )
+
+       document.write("<br>")
+
+       number = Number(prompt("Enter any no"))
+        if(number>0){
+            document.write("Positive")
+        }else if(number<0){
+            document.write("Negative")
+        }else{
+            document.write("Zero")
+        }
+
+</script>

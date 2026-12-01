@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task6</title>
+    </head>
+<body>
+    <style>
+        body{background-color: lightblue;}
+
+
+        .mainbox{margin: 30px auto;border:
+            2px solid black ;
+            width:600px;height:400px
+            ;position: relative;overflow:hidden;background-color: white;}
+        
+        .sun{width: 80px;height: 80px;
+            border-radius: 50%;
+            position: absolute;right: 110px;
+            background:yellow;top: 40px;} 
+            
+        .roof{border-left: 130px solid transparent;border-right:130px solid transparent;
+            top:110px;width:0;height:0;border-bottom: 90px solid peru;left: 182px;
+            position: absolute} 
+            
+         .house{width:210px;height:180px
+            ;top:200px;left: 210px;
+            right:190px;position:absolute;
+            background: plum;z-index:2;}
+            
+        .window1{width: 40px;height: 40px;
+            top:225px;right:215px;border:2px solid black;
+            position: absolute;background:palevioletred;z-index:3;}    
+
+        .window2{width: 40px;height: 40px;
+            top:225px;right:315px;border:2px solid black;
+            position: absolute;background:palevioletred;z-index:4;}     
+
+        .door{width:50px;height:105px;top:275px;right: 260px;
+            background:palevioletred;position: absolute;z-index:5;} 
+
+        .grass{width:100%;top:360px;height: 90px;
+            background: lightgreen;position: absolute;bottom:0;z-index: 1;}  
+    </style>
+
+    <div class="mainbox">
+      <div class="sun"></div>
+      <div class="roof"></div>
+      <div class="house"></div>
+      <div class="window1"></div>
+      <div class="window2"></div>
+      <div class="door"></div>
+      <div class="grass"></div>
+
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task9</title>
+</head>
+<body>
+    <style>
+
+        body{
+            background-image: url(flower2.webp);
+            background-position: center;
+            background-size: contain;
+
+        }
+
+        .box1{
+            width: 100px;
+            height: 100px;
+            position: relative;
+            background-color: rgb(255, 0, 149);
+            animation: slide 2s ease 2s infinite alternate;
+        }
+
+        @keyframes slide{
+           from{left:0px ;}
+           to {left: 200px;}
+        }
+
+        .ball{
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            position: absolute;
+            left: 300px;
+            background-color:violet;
+            top: 300px;
+            animation: bouncing 0.5s ease infinite alternate ;
+        }
+    
+         @keyframes bouncing{
+           from{transform:translateY(0px) ;}
+           to {transform:translateY(-100px) ;}
+        }
+
+        .heading{
+            top: 420px;
+            position: absolute;
+            text-align: left;
+            color:green;
+            font-size: large;
+            font-weight: bolder;
+            border: 2px solid black;
+            
+        }
+
+        .filters{
+            position: absolute;
+            top: 500px; ;
+        }
+
+        .gray{
+            filter: grayscale(100%);
+        }
+        .blur{
+            filter: blur(2px);
+        }
+        .bright{
+            filter: brightness(150%);
+            filter: contrast(200%);
+        }
+        .shadow{
+            filter: drop-shadow(2px 2px 3px red);
+        }
+  
+        @media only screen and {
+            min-width: 200px; and max-width: 600px ;}
+        
+        .name{
+            display: inline-block;
+            color: aqua;
+            font-weight: bold;
+            font-size: xx-large;
+            align-items: center;
+            animation: bounce1 2s ease-in-out  infinite;
+        } 
+        
+        @keyframes bounce1{
+            0%, 100%{
+                transform: translateY(0);
+            }
+            50%{
+                transform: translateY(-10px);
+            }
+        }
+
+    </style>
+
+
+    <div class="box1"> </div>
+    <div class="ball"></div>
+    <p class="heading"> CSS Filter Examples</p>
+    <div class="filters">
+    <img src="first.webp" alt="img" width="120px" height="60px">
+    <img src="first.webp" alt="img" width="120px" height="60px" class="gray">
+    <img src="first.webp" alt="img" width="120px" height="60px" class="blur">
+    <img src="first.webp" alt="img" width="120px" height="60px" class="bright">
+    <img src="first.webp" alt="img" width="120px" height="60px" class="shadow">
+ </div>
+    <p class="name">sanjith </p>
+</body>
+</html>
